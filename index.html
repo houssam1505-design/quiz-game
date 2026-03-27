@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HTML Knowledge Challenge</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;700&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="glass-container">
+    <header class="quiz-header">
+      <h1>HTML Challenge 💻</h1>
+      <div class="score-board">Score: <span id="current-score">0</span></div>
+    </header>
+    
+    <div class="progress-container">
+      <div id="progress-bar"></div>
+    </div>
+
+    <div id="quiz-area">
+      <div class="question-box">
+        <h2 id="question-text">What is the solution?</h2>
+        <div class="code-container" id="code-container">
+          <pre><code id="code-snippet"></code></pre>
+        </div>
+      </div>
+
+      <div class="options-grid" id="options-container">
+        <!-- Buttons will be injected here -->
+      </div>
+    </div>
+
+    <div id="result-area" class="hidden">
+      <div class="result-content">
+        <h2>Challenge Completed! 🎉</h2>
+        <p class="final-score" id="final-score-text"></p>
+        <div class="performance-message" id="performance-message"></div>
+        <button id="restart-btn" class="primary-btn">Try Again 🔄</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
